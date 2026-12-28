@@ -2,16 +2,18 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
-First, run the development server:
+This project requires Node.js 20.9.0 or newer. If you use nvm, run `nvm install` and `nvm use` from the project directory to select the version in `.nvmrc`.
+
+Install dependencies with Yarn:
 
 ```bash
-npm run dev
-# or
+yarn install
+```
+
+Then start the development server:
+
+```bash
 yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
